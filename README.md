@@ -162,6 +162,9 @@ Table of Contents
 * Leakage-Resistant Evaluation of AI-Generated Database Specifications in Specification-Driven Migration (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2610.12778)
 * Where LLM Agents Get Stuck Debugging Databases: Access More Than Reasoning (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.17304)
 * DataTrace: Benchmarking Data Agents for Evidence-Grounded Root-Cause Localization (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.18926)
+* When an AI agent makes a mistake in a database, what decides the damage? (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.30483)
+* Shoonya: Zero-Socket In-Process Small Language Models for Graph Databases with Schema-Epoch KV Caching, Live Catalog Logit Masking, and Verifier-Advantage Distillation (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.28502)
+* No Task Fails Every Time: Why One-Shot Audits Are Structurally Blind to Agent Damage (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2608.15286)
 
 ## Data Access
 ### Configuration Tuning
@@ -242,6 +245,7 @@ Table of Contents
 * Replace or Augment: Rethinking the Role of Learned Indexes in Relational Databases (VLDB 2026) [DOI](https://doi.org/10.14778/3845598.3845599)
 * SAIL: Self-Adaptive Index Learning with Hybrid Models (Extended Version) (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.13856)
 * Accelerating String-Heavy Queries with LLM Token Tables (VLDB 2026) [DOI](https://doi.org/10.14778/3836663.3836714)
+* Beyond the Bulk-Load Honeymoon: Longitudinal Benchmarking of Learned Indexes Under Sustained Storage Workloads (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.36532)
 #### Index
 ##### Index Structure
 * Learning to hash for indexing big data - A survey (2016)
@@ -811,6 +815,7 @@ Demonstrating SQLBarber: Leveraging Large Language Models to Generate Customized
 * The Case for a Learned Sorting Algorithm (SIGMOD 2020)
 * Defeating duplicates: A re-design of the LearnedSort algorithm (aiXiv 2021)
 * Towards Parallel Learned Sorting (arXiv 2022)
+* Efficient Semantic ORDER BY via Transitivity-Aware LLM Batch Sorting (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.32073)
 ### Join
 * SkinnerDB : Regret-Bounded Query Evaluation via Reinforcement Learning (VLDB 2018)
 * The Case for Learned In-Memory Joins (arXiv 2021)
@@ -835,6 +840,7 @@ Demonstrating SQLBarber: Leveraging Large Language Models to Generate Customized
 * Navigating Runtime Dynamism in Semantic Query Serving (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.04248)
 * KathDB-FAO: Optimizing Multimodal Queries through Operator Grouping and Code Reuse (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2609.28761)
 * Evergreen: Efficient Claim Verification for Semantic Aggregates (VLDB 2026) [DOI](https://doi.org/10.14778/3845598.3845600)
+* ACTIS: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.35595)
 ### Approximate Query Processing
 * DBEST: Revisiting approximate query processing engines with machine learning models (SIGMOD 2019)
 * LAQP: Learning-based Approximate Query Processing (2020)
@@ -850,6 +856,7 @@ Demonstrating SQLBarber: Leveraging Large Language Models to Generate Customized
 * 100x Cost & Latency Reduction: Performance Analysis of AI Query Approximation using Lightweight Proxy Models: [Experiments & Analysis] (SIGMOD 2026) [DOI](https://doi.org/10.1145/3802002)
 * Same Query, Different Answer: Run-to-Run Variance in Semantic Query Processing (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2610.13823)
 * Query-Centric Optimization of AI Workflows via Approximate Query Processing and Proxy Models (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2607.00254)
+* SignalCount: Approximate Counts with Structured and Semantic Predicates in Seconds (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.30779)
 ### Sheduling
 * Workload management for cloud databases via machine learning (ICDE 2016 WiseDB)
 * A learning-based service for cost and performance management of cloud databases （ICDEW 2017）(short version for WiSeDB)
@@ -1076,6 +1083,15 @@ Demonstrating SQLBarber: Leveraging Large Language Models to Generate Customized
 * Optimizing Query Decomposition for Reliable Validation (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.20511)
 * Asking What Matters: Disagreement-Guided Ambiguity Detection for Interactive Text-to-SQL (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.21645)
 * Know Your Context Bank: Repairing Inconsistency and Measuring Generalization in Context-Aware Text-to-SQL (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.26775)
+* Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.34363)
+* Mind the Trap As LLMs Guess the Data Model: Grain-Aware Guards Against Fan-out in Text-to-SQL and Its Benchmarks (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.29009)
+* Value-grounded schema-graph reasoning for auditable Text-to-SQL in electronic medical records (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.37363)
+* KwaiSQL: Preference-Optimized Selection for Enhanced Text-to-SQL Generation (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.37106)
+* BASIL-W: Scope-Aware Evidence for Text-to-SQL Selection (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.36264)
+* RubikSQL-HB: Agentic Text-to-SQL with Knowledge in the Loop (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.32772)
+* Know When to Abstain: Conformal Confidence Estimation for Text-to-SQL (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.31190)
+* Semantic-aware Decoding for Diverse Text-to-SQL under Schema Ambiguity (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.30873)
+* Reward Blindness: A Theoretical Framework for Diagnosing Reinforcement Learning Reward Limitations in Text-to-SQL (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.29930)
 
 ## SQL Related
 * Query2Vec (ArXiv)
