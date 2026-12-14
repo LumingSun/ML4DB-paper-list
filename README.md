@@ -168,6 +168,9 @@ Table of Contents
 * No Task Fails Every Time: Why One-Shot Audits Are Structurally Blind to Agent Damage (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2608.15286)
 * VeriMig: A Verification-Gated LLM Framework for Sybase ASE to SQL Server Migration (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.04670)
 * Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.04651)
+* Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.10717)
+* Building a Contract-Guided Agent for Big Data at ByteDance: Evidence, Plans, and Verified Outcomes (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.10222)
+* SLIM: Synthesizing Bespoke Streaming Jobs under Guarded Invariants (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.09179)
 
 ## Data Access
 ### Configuration Tuning
@@ -253,6 +256,7 @@ Table of Contents
 * Accelerating String-Heavy Queries with LLM Token Tables (VLDB 2026) [DOI](https://doi.org/10.14778/3836663.3836714)
 * Beyond the Bulk-Load Honeymoon: Longitudinal Benchmarking of Learned Indexes Under Sustained Storage Workloads (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.36532)
 * GLI: Graph Learned Index for Dynamic Graph Search (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.04893)
+* The Case for Synthesizing Dataset-Specific Indexes (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.11649)
 #### Index
 ##### Index Structure
 * Learning to hash for indexing big data - A survey (2016)
@@ -409,6 +413,7 @@ Table of Contents
 * Automatic Indexing in Oracle (VLDB 2025)
 * Evaluating the Practical Effectiveness of LLM-Driven Index Tuning on Microsoft SQL Server (VLDB 2026) [DOI](https://doi.org/10.14778/3827998.3828015)
 * STUBRIN: A Spatio-Temporal Prediction Enhanced Learned Index for Spatial Data (TKDE 2026) [DOI](https://doi.org/10.1109/tkde.2026.3682010)
+* Adaptive Ensemble Indexing for Temporal Information Retrieval via Learned Cost Models (SIGMOD 2026) [DOI](https://doi.org/10.1145/3856314)
 
 ### Materialized View
 * Automatic View Generation with Deep Learning and Reinforcement Learning (ICDE 2020)
@@ -419,6 +424,7 @@ Table of Contents
 * OCTOPUS: Towards A Tag Model for Cross-Query Reuse in Semantic Query Processing (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2610.32586)
 * SemReuse: Certified Reuse of Cached Natural-Language Views for Semantic Operators (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2610.16035)
 * Semantic Views: Certified Reuse of LLM Labels Across Semantic Queries (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2610.12768)
+* SemMV: Materialized Views for Semantic Query Processing over Evolving Data (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.05260)
 #### Schema & Partition
 * Schism: a Workload-Driven Approach to Database Replication and Partitioning (VLDB 2010)
 * Skew-Aware Automatic Database Partitioning in Shared-Nothing, Parallel OLTP Systems (SIGMOD 2012)
@@ -533,6 +539,7 @@ Demonstrating SQLBarber: Leveraging Large Language Models to Generate Customized
 * E-LQO: A Comprehensive Energy Evaluation Framework for Learned Query Optimization (SIGMOD 2026) [DOI](https://doi.org/10.1145/3837107)
 * Concord: A Video Relational Algebra for Cross-Modal Query Optimization (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2609.05756)
 * Rethinking Query Optimization for Multi-Agent Systems (VLDB 2026) [DOI](https://doi.org/10.14778/3845598.3845602)
+* NeurQO: Query Optimization as a Learnable Function (SIGMOD 2026) [DOI](https://doi.org/10.1145/3856358)
 
 ### Query Rewrite
 * Sia: Optimizing Queries using Learned Predicates (SIGMOD 2021)
@@ -583,6 +590,7 @@ Demonstrating SQLBarber: Leveraging Large Language Models to Generate Customized
 * SWatcher+: A Holistic Approach to Deploying Learned Cardinality Estimators in a Dynamic Setting (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2610.28270)
 * Bespoke-Card: Why Tune When You Can Generate? Synthesizing Workload-Specific Cardinality Estimators (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2606.09361)
 * Supervised and LLM-Augmented Cardinality Estimation for Similarity Queries on Knowledge Graphs (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2610.41669)
+* How Good Are Learned Cardinality Estimators, Really? A Comprehensive Experimental Study: [Experiments & Analysis] (SIGMOD 2026) [DOI](https://doi.org/10.1145/3856352)
 #### Data-based
 * Self-Tuning, GPU-Accelerated Kernel Density Models for Multidimensional Selectivity Estimation (SIGMOD 2015)
 * Estimating Join Selectivities using Bandwidth-Optimized Kernel Density Models (VLDB 2017)
@@ -687,6 +695,8 @@ Demonstrating SQLBarber: Leveraging Large Language Models to Generate Customized
 * Cross-Database Query Cost Estimation: A Comparative Study of Classic ML, Transformers, and LLMs
 * Bootstrapping Learned Cost Models with Synthetic SQL Queries (arXiv 2025)
 * When Is One Query per Template Enough? Adapting Learned Cost Models to New Hardware (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.05892)
+* TFA: Adapting Tabular Foundation Models for Query Execution Time Prediction (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.17238)
+* Embrace Overfitting: Memory-Augmented Query Costing at Databricks (VLDB 2026) [DOI](https://doi.org/10.14778/3860016.3860043)
 
 #### Concurrent
 * PQR: Predicting query execution times for autonomous workload management （ICAC 2008）
@@ -817,6 +827,7 @@ Demonstrating SQLBarber: Leveraging Large Language Models to Generate Customized
 * WeaveData: A Multimodal Data Analysis System with Self-Critiquing and Self-Evolving LLM Plans (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2609.34764)
 * Cost-Aware Optimization for Agentic Query Execution (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2606.03152)
 * Cost-Gated Semantic Query Plan Arbitration and Calibrated Dynamic Decision Models for Property-Graph Databases (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.07061)
+* PLOP: Cost-Based Placement of Semantic Operators in Hybrid Query Plans (SIGMOD 2026) [DOI](https://doi.org/10.1145/3857757)
 
 ## Query Execution
 ### Sort
@@ -853,6 +864,8 @@ Demonstrating SQLBarber: Leveraging Large Language Models to Generate Customized
 * Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.02918)
 * DecideSQL: Probabilistic Semantic Query Processing with Decision Models (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.00962)
 * Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.00949)
+* EMMA: Efficient and Effective Cooperative Multi-Modal Analytics over Embodied AI Data (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.33765)
+* The Stretto Execution Engine for Semantic Data Systems (SIGMOD 2026) [DOI](https://doi.org/10.1145/3858432)
 ### Approximate Query Processing
 * DBEST: Revisiting approximate query processing engines with machine learning models (SIGMOD 2019)
 * LAQP: Learning-based Approximate Query Processing (2020)
@@ -1111,6 +1124,12 @@ Demonstrating SQLBarber: Leveraging Large Language Models to Generate Customized
 * Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.06867)
 * Large Language Models for Structured Clinical Data Analysis: Dual-Agent Grounding and Validation (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2609.34039)
 * AV-SQL: Decomposing Complex Text-to-SQL Queries with Agentic Views (VLDB 2026) [DOI](https://doi.org/10.14778/3849423.3849449)
+* FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.14463)
+* Can LLM Agents Be Forward-Deployed Engineers? Requirement Discovery and Delivery for Enterprise Text-to-SQL (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.03551)
+* SQLMorph: Query Mutation and Fine-Grained Metrics for Text-to-SQL Evaluation (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2609.08950)
+* Arming Data Agents with Tribal Knowledge (VLDB 2026) [DOI](https://doi.org/10.14778/3849398.3849410)
+* GeoSQLForge: Relation-Aware Data Synthesis for Spatial Text-to-SQL (VLDB 2026) [DOI](https://doi.org/10.14778/3860016.3860027)
+* RA-SQL: Relational Algebra as Deterministic Chain-of-Thought for Natural Language to SQL (SIGMOD 2026) [DOI](https://doi.org/10.1145/3856364)
 
 ## SQL Related
 * Query2Vec (ArXiv)
