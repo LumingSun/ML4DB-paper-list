@@ -117,6 +117,7 @@ Table of Contents
 * VLDB S.I.: harnessing the power of foundation models for data management (VLDBJ 2026) [DOI](https://doi.org/10.1007/s00778-026-01009-y)
 * Benchmarking Native In-Database TPCx-AI at 100 Terabytes in Ocient Hyperscale Data Warehouse: An Eight-Use-Case Study of Classical and Statistical ML on Relational Primitives (VLDB 2026) [DOI](https://doi.org/10.14778/3827998.3828022)
 * Supporting Time Series and Tabular Foundation Models in BigQuery (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.03125)
+* Claim-Aware Data Systems: Managing Capability Claims as Stateful Views for Composite AI Pipelines (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2609.33505)
 ### Training Data Collection
 * Expand your Training Limits! Generating Training Data for ML-based Data Management (SIGMOD 2021)
 * DataFarm: Farm Your ML-based Query Optimizer's Food! - Human-Guided Training Data Generation -. (CIDR 2022)
@@ -178,6 +179,8 @@ Table of Contents
 * BranchBenchV2 for Agentic Data Workloads (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.09305)
 * EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.01881)
 * NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.11756)
+* Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.40654)
+* CloudDBOpsBench: Fine-Grained Process Evaluation of Agents for Cloud Database Operations (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.36383)
 
 ## Data Access
 ### Configuration Tuning
@@ -878,6 +881,7 @@ Demonstrating SQLBarber: Leveraging Large Language Models to Generate Customized
 * EMMA: Efficient and Effective Cooperative Multi-Modal Analytics over Embodied AI Data (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2611.33765)
 * The Stretto Execution Engine for Semantic Data Systems (SIGMOD 2026) [DOI](https://doi.org/10.1145/3858432)
 * SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.10198)
+* Farsight: A Database-Native Framework for LLM-Backed Query Processing (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.38503)
 ### Approximate Query Processing
 * DBEST: Revisiting approximate query processing engines with machine learning models (SIGMOD 2019)
 * LAQP: Learning-based Approximate Query Processing (2020)
@@ -915,6 +919,7 @@ Demonstrating SQLBarber: Leveraging Large Language Models to Generate Customized
 * Scheduling OLTP Transactions via Machine Learning （2019）
 * Polyjuice: High-Performance Transactions via Learned Concurrency Control (OSDI 2021)
 * Modeling Concurrency Control as a Learnable Function (SIGMOD 2026) [DOI](https://doi.org/10.1145/3802088)
+* Who Leads Next, and When? Adaptive Leader Management in BFT Data Management Systems (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.27553)
 
 ## Text-to-SQL
 * SQLNet: Generating Structured Queries From Natural Language Without Reinforcement Learning (arXiv 2017)
@@ -1147,6 +1152,10 @@ Demonstrating SQLBarber: Leveraging Large Language Models to Generate Customized
 * From ICL to SFT: Rethinking Workload-Adapted Enterprise NL-to-SQL with Fine-Tuned SLMs (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.20252)
 * User-Intent Alignment in Text-to-SQL: Comparing Business-Intent and SQL-Realisation Clarification (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.27249)
 * CHIEF: Cost-Efficient Hybrid Text-to-Query Execution-in-the-loop Framework over EHR Tables and Clinical Notes (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.20006)
+* BridgeSQL: Bridging the Synthesis-Execution Gap in Text-to-SQL with Execution-Grounded Data Curation (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.36467)
+* Right Rows, Wrong Rule? Testing Text-to-SQL Filters by Recombining Observed Values (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.41206)
+* Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.40621)
+* Is the Model to Blame? Auditing Column Errors in Text-to-SQL (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.38201)
 
 ## SQL Related
 * Query2Vec (ArXiv)
@@ -1170,6 +1179,7 @@ Demonstrating SQLBarber: Leveraging Large Language Models to Generate Customized
 * SQL2SQLBench: A Benchmark for Database Dialect Translation (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.00785)
 * SQLGovernor: An LLM-Powered Framework for SQL Lifecycle Governance (VLDB 2026) [DOI](https://doi.org/10.14778/3849423.3849450)
 * Studying and Benchmarking Automated Test Generation for SQL (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.23632)
+* Pipette: A Self-Checking Query Language for LLM Agents -- Learned from One Page, Trained into a 4B Model (arXiv 2026) [[arXiv]](https://arxiv.org/abs/2612.33805)
 
 ## Stargazers over time
 
